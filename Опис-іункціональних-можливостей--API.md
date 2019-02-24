@@ -5,7 +5,7 @@
 ____
 MathQuill та MathJax будуть використовуватися бещпосереднто на сайті
 ____
-### Приклад використання Math.ly API у Python3:###
+### Приклад використання Math.ly API у Python3:
 ```python
 from pprint import pprint
 import requests
