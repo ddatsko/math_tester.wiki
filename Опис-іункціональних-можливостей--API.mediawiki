@@ -1,0 +1,20 @@
+У проекті я планую використовувати такі основні веб ресурси:
+*[https://math.ly/ Math.ly] (генерація випадкового тестового завдання на вказану тему)
+*[https://www.mathjax.org/ MathJax] для відображення математики на сайті
+*[http://mathquill.com/ MathQuill] для вводу математики
+----
+MathJax і MathQuill не будуть використовуватись у Python коді, а тільки на сайті і можливо у '''.js''' файлах.
+----
+Приклад використання Math.ly API у Python 3:
+<code>
+<syntaxhighlight lang="Python" line='line'>
+def quickSort(arr):
+	less = []
+	pivotList = []
+	more = []
+	if len(arr) <= 1:
+		return arr
+	else:
+		pass
+</syntaxhighlight>
+</code>
